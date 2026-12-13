@@ -1,0 +1,112 @@
+#gallery-wrapper-comp-lj2hf0xg,
+#pro-gallery-comp-lj2hf0xg,
+#pro-gallery-comp-lj2hf0xg .pro-gallery-parent-container,
+#gallery-horizontal-scroll-comp-lj2hf0xg {
+  height: 505px !important;
+}
+
+#gallery-wrapper-comp-lj2hf0xg {
+  position: relative !important;
+  overflow: visible !important;
+}
+
+#gallery-horizontal-scroll-comp-lj2hf0xg {
+  width: 100% !important;
+  overflow-x: auto !important;
+  overflow-y: hidden !important;
+  scrollbar-width: none;
+  scroll-snap-type: x mandatory;
+}
+
+#gallery-horizontal-scroll-comp-lj2hf0xg::-webkit-scrollbar { display: none; }
+
+#gallery-horizontal-scroll-comp-lj2hf0xg .gallery-horizontal-scroll-inner {
+  display: flex !important;
+  width: max-content !important;
+  height: 700px !important;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+.emcel-featured-card {
+  flex: 0 0 calc((100vw - 7.8125vw - 20px) / 3) !important;
+  width: calc((100vw - 7.8125vw - 20px) / 3) !important;
+  max-width: 470px;
+  height: auto;
+  scroll-snap-align: start;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.emcel-featured-card .gallery-item-container,
+.emcel-featured-card [data-hook="item-wrapper"],
+.emcel-featured-card [data-hook="image-item"] {
+  width: 100% !important;
+  height: 430px !important;
+}
+
+.emcel-featured-card .gallery-item-container {
+  position: relative !important;
+  height: auto !important;
+  margin: 0 !important;
+  opacity: 1 !important;
+  display: block !important;
+  overflow: visible !important;
+}
+
+.emcel-featured-card .gallery-item-common-info-outer {
+  height: 75px !important;
+  display: block !important;
+  visibility: visible !important;
+  background: #fff;
+}
+
+.emcel-featured-card .info-element-title,
+.emcel-featured-card [data-hook="item-title"] {
+  color: #2D2727 !important;
+  font: normal normal normal 16px/1.4em madefor-text, helvetica, sans-serif !important;
+  text-transform: uppercase;
+}
+
+.emcel-featured-controls {
+  position: absolute;
+  inset: 0;
+  z-index: 50;
+  pointer-events: none;
+}
+
+.emcel-featured-controls button {
+  position: absolute;
+  top: var(--emcel-control-top, 189px);
+  width: 52px;
+  height: 52px;
+  border: 1px solid #2D2727;
+  border-radius: 50%;
+  background: #fff;
+  color: #2D2727;
+  font-size: 34px;
+  line-height: 44px;
+  cursor: pointer;
+  pointer-events: auto;
+}
+
+.emcel-featured-controls button[hidden] {
+  display: none !important;
+}
+
+.emcel-featured-prev { left: 20px; }
+.emcel-featured-next { right: 20px; }
+
+@media (max-width: 750px) {
+  .emcel-featured-card {
+    flex-basis: 82vw !important;
+    width: 82vw !important;
+  }
+  #gallery-wrapper-comp-lj2hf0xg,
+  #pro-gallery-comp-lj2hf0xg,
+  #pro-gallery-comp-lj2hf0xg .pro-gallery-parent-container,
+  #gallery-horizontal-scroll-comp-lj2hf0xg {
+    height: 445px !important;
+  }
+}
+
